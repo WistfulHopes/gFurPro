@@ -1,7 +1,6 @@
 {
 	"FileVersion": 3,
 	"Version": 3,
-	"VersionName": "5.4.1",
 	"FriendlyName": "GFur PRO",
 	"Description": "Shell based fur plugin.",
 	"Category": "Rendering",
